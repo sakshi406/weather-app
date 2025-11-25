@@ -6,40 +6,46 @@ A simple weather application built with React and Vite that fetches and displays
 
 - Search for weather information by city name.
 - Displays:
-    - Current temperature.
-    - Humidity levels.
-    - Wind speed.
-    - Weather icon and location.
+  - Current temperature.
+  - Humidity levels.
+  - Wind speed.
+  - Weather icon and location.
 - Responsive and user-friendly design.
 
 ## Tech Stack
 
-- **Frontend**: React, CSS
-- **Build Tool**: Vite
-- **API**: OpenWeatherMap API
+- Frontend: React, CSS
+- Build Tool: Vite
+- API: OpenWeatherMap API
 
 ## Installation
 
 1. Clone the repository:
-     ```bash
-     git clone https://github.com/your-username/weather-app.git
-     cd weather-app
-     ```
+
+```bash
+git clone https://github.com/your-username/weather-app.git
+cd weather-app
+```
 
 2. Install dependencies:
-     ```bash
-     npm install
-     ```
 
-3. Create a `.env` file in the root directory and add your OpenWeatherMap API key:
-     ```env
-     VITE_API_KEY="your_api_key_here"
-     ```
+```bash
+npm install
+```
+
+3. Create a `.env.local` (or `.env`) file in the project root and add your OpenWeatherMap API key:
+
+```env
+VITE_API_KEY="your_api_key_here"
+```
+
+NOTE: `.env`/`.env.local` is listed in `.gitignore` to avoid committing secrets. Consider adding a `.env.example` with the variable name (without the key) for collaborators.
 
 4. Start the development server:
-     ```bash
-     npm run dev
-     ```
+
+```bash
+npm run dev
+```
 
 5. Open your browser and navigate to `http://localhost:5173`.
 
@@ -63,7 +69,7 @@ weather-app/
 │   ├── main.jsx
 │   ├── index.css
 ├── public/
-├── .env
+├── .env.example
 ├── .gitignore
 ├── package.json
 ├── vite.config.js
@@ -73,12 +79,12 @@ weather-app/
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the MIT License.
 
 ## Acknowledgments
 
-- [OpenWeatherMap API](https://openweathermap.org/api) for providing weather data.
-- [Vite](https://vitejs.dev/) for the fast development experience.
-- [React](https://reactjs.org/) for the UI framework.
+- OpenWeatherMap API for providing weather data.
+- Vite for the fast development experience.
+- React for the UI framework.
 
-Feel free to contribute to this project by submitting issues or pull requests!# weather-app
+Contributions welcome — feel free to open issues or pull requests.
