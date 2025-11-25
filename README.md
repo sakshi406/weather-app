@@ -81,4 +81,4 @@ This project is licensed under the [MIT License](LICENSE).
 - [Vite](https://vitejs.dev/) for the fast development experience.
 - [React](https://reactjs.org/) for the UI framework.
 
-Feel free to contribute to this project by submitting issues or pull requests!
+Feel free to contribute to this project by submitting issues or pull requests!# weather-app
